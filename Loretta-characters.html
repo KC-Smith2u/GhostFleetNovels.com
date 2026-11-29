@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Characters — The Loretta</title>
+    <link rel="stylesheet" href="css/stylesPD.css" />
+</head>
+<body>
+    <br />
+    <div class="main-header">
+        <header class="header">
+            <h1 class="top-header">Characters</h1>
+        </header>
+    </div>
+    <br />
+    <section class="hero">
+        <img src="images/Loretta cover 1.png" id="cover-art" alt="The Loretta book cover">
+        <br />
+    </section>
+
+    <section class="meet-characters">
+        <h2>Meet the Characters</h2>
+        <ul class="characters">
+           <li><a href="#" onclick="showCharacter('ghost'); return false;"><strong>Fleet Admiral Ken Johnson:</strong></a> A scientist and founder of Ghost Industries, Planetary Defense, and Ghost Fleet who along with Sam Connors, after accidentally discovering faster-than-light travel during an engine test aboard Shuttle Two, finds themselves lost and stranded aboard an alien starship.<br /> &bull; Role: Protagonist, scientist, owner of Ghost Industries, Fleet Admiral (known as Commander Graveyard Ghost).</li>
+            <li><a href="#" onclick="showCharacter('sam'); return false;"><strong>Sam Connors:</strong></a> Scientist, co-protagonist, Ghost's closest friend, who along with Ghost, after accidentally discovering faster-than-light travel during an engine test aboard Shuttle Two, finds themselves lost and stranded aboard an alien starship.</li>
+            <li><a href="#" onclick="showCharacter('krazt'); return false;"><strong>Admiral Elect C’rzel Krazt:</strong></a> Role: Commander of the Loretta</li>
+            <li><a href="#" onclick="showCharacter('batez'); return false;"><strong>Zh’rty Batez:</strong></a> Resource Officer aboard the Loretta</li>
+            <li><a href="#" onclick="showCharacter('lonzy'); return false;"><strong>Commander Lonzy Xyzot:</strong></a> Cartography and Astrophysics Commander, fourth in command onboard the Loretta.</li>
+            <li><a href="#" onclick="showCharacter('zenna'); return false;"><strong>Lieutenant Zeena Xyzot:</strong></a> Assistant Chief Engineer onboard the Loretta.</li>
+            <li><a href="#" onclick="showCharacter('boltz'); return false;"><strong>Master Sergeant Boltz:</strong></a> Role: Boren security Chief, assigned as Ghost's personal escort.</li>
+            <li><a href="#" onclick="showCharacter('zeek'); return false;"><strong>Sergeant Zeekm’ze Nzorgat:</strong></a> Role: Boren security assigned as Sam's personal escort.</li>
+            <li><a href="#" onclick="showCharacter('ptzil'); return false;"><strong>P’Tzil Krazt:</strong></a> Role: Civilian silver-skinned Loren. Admiral Elect Krazt's wife. Runs the largest shopping center aboard the Loretta.</li>
+        </ul>
+    </section>
+
+    <!-- Modal Popup -->
+    <div id="characterModal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img id="modalImage" src="images/PD Logo.jpeg" alt="" style="width: 50%; height: auto;">
+            <h2 id="modalTitle"></h2>
+            <p id="modalDesc"></p>
+        </div>
+    </div>
+
+    <a href="index.html">
+        <button type="button">Back to Home</button>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 KC Smith | All Rights Reserved</p>
+    </footer>
+
+    <script src="js/loretta.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ghost Fleet</title>
+    <link rel="stylesheet" href="css/stylesPD.css" />
+    <script src="js/script.js" defer></script>
+    <style>
+        body {
+            background-image: url("images/Ghost Fleet Logo.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        #mainDiv {
+            background-color: rgba(0, 0, 0, 0.75);
+            border-radius: 10px;
+            padding: 12px 16px;
+        }
+
+        #mainDiv:empty {
+            display: none;
+        }
+    </style>
+</head>
+
+<body id="bodyContainer">
+
+    <div id="titleContainer">
+        <h1 class="title">Ghost Fleet</h1>
+    </div>
+
+    <section class="about">
+        <div class="textData">
+            <p>
+                Ghost Fleet is the space exploration division of Ghost Industries. Created to explore, protect, and represent humanity beyond Earth, Ghost Fleet operates advanced spacecraft and works alongside numerous alien civilizations. Its personnel include military officers, scientists, diplomats, physicians, and specialists who face threats ranging from hostile extraterrestrial powers to planet-destroying weapons while fostering peaceful relations between species.
+            </p>
+        </div>
+
+        <br>
+
+        <div class="buttonRow">
+            <a href="about.html">
+                <button type="button" class="buttonClick1" onmouseover="GhostFleetHover()" onmouseout="MouseClear()">Ghost Fleet Novels</button>
+            </a>
+        </div>
+
+        <br>
+
+        <div class="buttonRow">
+            <a href="paradine.html">
+                <button type="button" class="buttonClick1" id="b0" onmouseover="BookZerobuttonClicked()" onmouseout="MouseClear()">The Last Guardians of Paradine</button>
+            </a>
+            <a href="PlanetaryDefense.html">
+                <button type="button" class="buttonClick1" id="b1" onmouseover="BookOnebuttonClicked()" onmouseout="MouseClear()">Planetary Defense</button>
+            </a>
+            <a href="loretta.html">
+                <button type="button" class="buttonClick1" id="b2" onmouseover="BookTwobuttonClicked()" onmouseout="MouseClear()">The Loretta</button>
+            </a>
+            <a href="CommingSoon.html">
+                <button type="button" class="buttonClick1" id="b3" onmouseover="BookthreebuttonClicked()" onmouseout="MouseClear()">Beta Prime</button>
+            </a>
+            <a href="CommingSoon.html">
+                <button type="button" class="buttonClick1" id="b4" onmouseover="BookfourbuttonClicked()" onmouseout="MouseClear()">Return to Beta Prime</button>
+            </a>
+            <a href="CommingSoon.html">
+                <button type="button" class="buttonClick1" id="b5" onmouseover="BookfivebuttonClicked()" onmouseout="MouseClear()">Assyria</button>
+            </a>
+        </div>
+
+        <br>
+
+        <div class="textData" id="mainDiv"></div>
+    </section>
+
+</body>
+</html>

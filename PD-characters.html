@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Characters — Planetary Defense</title>
+  <link rel="stylesheet" href="css/stylesPD.css" />
+</head>
+<body>
+  <br />
+  <div class="main-header">
+    <header class="header">
+      <h1 class="top-header">Characters</h1>
+    </header>
+  </div>
+  <br />
+  <section class="hero">
+    <img src="images/Planetary Defense book cover created by ChatGPT.png" id="cover-art" alt="Planetary Defense book cover">
+    <br />
+  </section>
+
+  <section class="meet-characters">
+    <h2>Primary Leads</h2>
+    <ul class="characters">
+      <li><a href="#" onclick="showCharacter('ken'); return false;"><strong>Fleet Admiral Ken Johnson:</strong></a> A scientist and founder of Ghost Industries and Planetary Defense, who experiences a near-fatal accident and finds himself temporarily in a virtual world. &bull; Role: Protagonist, scientist, owner of Ghost Industries, Fleet Admiral of Planetary Defense and Ghost Fleet (known by his code name Commander Graveyard Ghost).</li>
+      <li><a href="#" onclick="showCharacter('cindy'); return false;"><strong>Cindy Donaldson:</strong></a> A doctor who also ends up in the virtual world after the same accident as Ken. She specializes in DNA manipulation and advanced technologies. &bull; Role: Co-protagonist, medical doctor, scientist, one of Ken’s close companions.</li>
+      <li><a href="#" onclick="showCharacter('david'); return false;"><strong>David Johnson:</strong></a> Role: Ken’s grandson, computer prodigy.</li>
+      <li><a href="#" onclick="showCharacter('julie'); return false;"><strong>Julie Smith:</strong></a> A doctor who is a close friend of Dr. Cindy Donaldson and has been supportive throughout her recovery. &bull; Role: Cindy’s best friend, David’s girlfriend, doctor.</li>
+      <li><a href="#" onclick="showCharacter('sam'); return false;"><strong>Sam Connors:</strong></a> Role: Ken’s top scientist and close friend.</li>
+      <li><a href="#" onclick="showCharacter('isaac'); return false;"><strong>Isaac Econovich:</strong></a> A former Russian military officer who becomes involved in counterterrorism efforts and is the founder of Zashchitniki Zemli. &bull; Role: Russian anti-terrorism expert, leader of Zashchitniki Zemli (Defenders of the Earth).</li>
+      <li><a href="#" onclick="showCharacter('regina'); return false;"><strong>Regina Econovich:</strong></a> Isaac’s wife, geologist, scientist. Charcoal brown hair, mahogany eyes, described as beautiful and intelligent. Works in geology and environmental research.</li>
+      <li><a href="#" onclick="showCharacter('mary'); return false;"><strong>The Marine - Mary Chambers:</strong></a> Role: Elite Marine, Guardian, key field operative. Description: 5’4”, petite, highly skilled, black belt in martial arts, known for her intuition and combat prowess. Overcomes adversity, including wrongful court-martial and near-death experiences. Becomes a symbol of heroism.</li>
+    </ul>
+
+    <br />
+    <h2>Command &amp; Technical Division</h2>
+    <ul class="characters">
+      <li><a href="#" onclick="showCharacter('peter'); return false;"><strong>Peter Hall:</strong></a> Role: Retired US Marine Corps Brigadier General, head of security and anti-terrorism at Ghost Industries/Planetary Defense. A key figure in developing advanced weapons for Planetary Defense.</li>
+      <li><a href="#" onclick="showCharacter('roy'); return false;"><strong>Colonel Roy Dickerson:</strong></a> Role: Head of counter-terrorism training, later security chief. An expert in advanced energy systems, contributing to the team's technological advancements.</li>
+      <li><a href="#" onclick="showCharacter('leon'); return false;"><strong>Leon MacLeod:</strong></a> Role: System administrator at UCLA, friend of David, later recruited for advanced signal analysis.</li>
+      <li><a href="#" onclick="showCharacter('greta'); return false;"><strong>Greta Faust:</strong></a> Isaac’s close friend, scientist. Stout, 160cm tall, ash-brown hair, hazel eyes, PhD in quantum mechanics. Twin sister of Eric Fritz.</li>
+      <li><a href="#" onclick="showCharacter('eric'); return false;"><strong>Eric Fritz:</strong></a> Scientist, engineer, twin brother of Greta. Multiple PhDs, known as “The Professor,” key in developing new energy systems and engines.</li>
+      <li><a href="#" onclick="showCharacter('lori'); return false;"><strong>Lori Rutherford:</strong></a> Role: Weapons expert, head of advanced weapons at Planetary Defense. A skilled engineer working on cutting-edge weaponry for the defense team.</li>
+    </ul>
+  </section>
+
+  <!-- Modal Popup -->
+  <div id="characterModal" class="modal" style="display:none;">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <img id="modalImage" src="images/PD Logo.jpeg" alt="" style="width: 50%; height: auto;">
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+
+  <a href="index.html">
+    <button type="button">Back to Home</button>
+  </a>
+
+  <footer>
+    <p>&copy; 2026 KC Smith | All Rights Reserved</p>
+  </footer>
+
+  <script src="js/pd.js" defer></script>
+</body>
+</html>
