@@ -1,0 +1,205 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #000000;
+    color: #fff;
+    background-image: url("../images/Ghost Fleet Logo.png");
+    background-size: cover; /* scales to fill screen */
+    background-position: center; /* centers the image */
+    background-repeat: no-repeat; /* prevents tiling */
+    background-attachment: fixed;
+}
+
+.main-header {
+    background-color: rgba(34, 34, 34, 0.72);
+    padding: 8px 16px;
+    width: 75%;
+    max-width: 900px;
+    margin: 0 auto;
+    border: 2px groove #5112e6;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+.header {
+    font-size: 24px;
+    margin: 0;
+}
+
+.textData {
+    font-size: 1.3rem;
+    color: rgba(73, 230, 136, 0.96);
+    text-shadow: 1px 2px #685e1e;
+}
+
+#cover-art {
+    width: 25%;
+    max-width: 320px;
+    height: auto;
+}
+
+button {
+    background-color: #ff4500;
+    color: #fff;
+    padding: 10px 20px;
+    min-height: 44px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+#cover-logo {
+    width: 15%;
+    height: auto;
+}
+
+button:hover {
+    background-color: #ff6347;
+}
+
+.about {
+    text-align: left;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 960px;
+    font-size: 16px;
+    background-color: rgba(20, 20, 20, 0.78);
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.meet-characters {
+    text-align: left;
+    color: #e6e6e6;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 960px;
+    font-size: 16px;
+    background-color: rgba(34, 34, 34, 0.88);
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.buttonRow {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+}
+
+.characters {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: #ffdead;
+    justify-content: flex-start;
+    text-align: left;
+    padding-left: 20px;
+}
+
+.modal {
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(5, 184, 238, 0.4);
+}
+
+.modal-content {
+    text-align: left;
+    background-color: #77e0c6;
+    color: #000000;
+    margin: 10% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 85%;
+    max-width: 420px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.close {
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 1;
+    cursor: pointer;
+}
+
+a {
+    color: #ffdead;
+    text-decoration: none;
+}
+
+a::after {
+    color: #ffdead;
+}
+
+footer {
+    margin: 24px auto 16px;
+    padding: 10px;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+/* Mobile & narrow-screen rules */
+@media (max-width: 600px) {
+    body {
+        background-attachment: scroll;
+    }
+
+    .main-header {
+        width: 92%;
+        border-radius: 16px;
+    }
+
+    .header {
+        font-size: 19px;
+    }
+
+    #cover-art {
+        width: 70%;
+        max-width: 260px;
+    }
+
+    .about,
+    .meet-characters {
+        margin: 12px;
+        padding: 14px;
+    }
+
+    .buttonRow {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .buttonRow a {
+        width: 100%;
+    }
+
+    .buttonRow button,
+    .buttonClick1 {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .characters {
+        padding-left: 16px;
+    }
+
+    .modal-content {
+        margin: 18% auto;
+        width: 92%;
+        padding: 16px;
+    }
+}

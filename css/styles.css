@@ -1,0 +1,59 @@
+
+#bodyContainer {
+    font-size: 62.5%;
+    font-family: Georgia, 'Times New Roman';
+    background-color: antiquewhite;
+    flex: auto;
+}
+
+.title {
+    font-size: 3rem;
+    color: #d0e849;
+    text-align: center;
+    margin: 2px 10px 2px 10px;
+    text-shadow: 2px 2px gray;
+    
+}
+
+#titleContainer {
+    background-color: dodgerblue;
+    width: fit-content;
+    border: groove 5px silver;
+    border-radius: 25px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.buttonClick {
+    font-size: 1.3rem;
+    background-color: dodgerblue;
+    color: yellow;
+    border-radius: 40%;
+    border:ridge 2px red;  
+    padding: 12px 15px 12px 14px;
+    
+}
+.buttonClick1 {
+    width: 230px;
+    font-size: 1.3rem;
+    background-color: dodgerblue;
+    color: gold;
+    text-shadow: 2px 2px goldenrod;
+    border-radius: 40%;
+    border:ridge 2px red;  
+    padding: 12px 15px 12px 14px;
+    
+}
+
+#mainDiv {
+    font-size: 1.6rem;
+    color: navy;
+    text-shadow: 2px 2px lightblue;
+        ;
+}
+
+.textData {
+    font-size: 1.3rem;
+    color:rgba(73, 164, 230, 0.96);
+    text-shadow: 1px 2px #685e1e;
+    
+}
