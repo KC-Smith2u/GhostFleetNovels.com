@@ -23,7 +23,7 @@
         leon: {
             title: "Leon MacLeod",
             desc: "System administrator at UCLA and friend of David; later recruited for advanced signal analysis. Scottish, wild red hair, deep blue eyes, with multiple degrees in computing, quantum engineering, physics, electrical engineering, and communications.",
-            image: "images/Leon McCustard.jpeg"
+            image: "images/leon-macleod-name-card.jpg"
         },
         sam: {
             title: "Sam Connors",
