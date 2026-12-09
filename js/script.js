@@ -43,3 +43,12 @@ function MouseClear() {
     document.getElementById("mainDiv").textContent =
         "";
 }
+
+function downloadPDF1() {
+    const a = document.createElement('a');
+    a.href = 'pdf/short-stories/The-Marine-and-the-Silent-Ship.pdf';
+    a.download = 'The-Marine-and-the-Silent-Ship.pdf';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+}
