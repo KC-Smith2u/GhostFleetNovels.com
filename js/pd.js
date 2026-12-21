@@ -28,7 +28,7 @@
         sam: {
             title: "Sam Connors",
             desc: "Ken's top scientist and close friend. About 28 years old, 5'10, short reddish-brown hair, PhD in quantum physics and chemistry, and a black belt in martial arts.",
-            image: "images/Sam Conners.jpeg"
+            image: "images/Sam Conners.png"
         },
         isaac: {
             title: "Isaac Econovich",
