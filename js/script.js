@@ -39,14 +39,30 @@ function BookfivebuttonClicked() {
         "Assyria uncovers some of the greatest mysteries in the Ghost Fleet universe. As Emperor Hoshea struggles to prevent civil war, the truth behind Beta Prime's destruction, the Guardians, the Bracelets of Power, and the rise of sentient artificial intelligence begins to emerge.";
 }
 
+function ExtrabuttonClicked() {
+    document.getElementById("mainDiv").textContent =
+        "Short stories";
+}
+
 function MouseClear() {
     document.getElementById("mainDiv").textContent =
         "";
 }
 
 function downloadPDF1() {
+    //ert("Download button clicked");
     const a = document.createElement('a');
     a.href = 'pdf/short-stories/The-Marine-and-the-Silent-Ship.pdf';
+    a.download = 'The-Marine-and-the-Silent-Ship.pdf';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+}
+
+function downloadPDFAwakening() {
+    //ert("Download button clicked");
+    const a = document.createElement('a');
+    a.href = 'pdf/excerots/The_Awakening_-_a_sample_from_Planetary_Defense_by_KC_Smith.pdf';
     a.download = 'The-Marine-and-the-Silent-Ship.pdf';
     document.body.appendChild(a);
     a.click();
