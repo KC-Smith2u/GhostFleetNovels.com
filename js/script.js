@@ -59,10 +59,10 @@ function downloadPDF1() {
     a.remove();
 }
 
-function downloadPDFAwakening() {
+function downloadPDFChapter1() {
     //ert("Download button clicked");
     const a = document.createElement('a');
-    a.href = 'pdf/excerots/The_Awakening_-_a_sample_from_Planetary_Defense_by_KC_Smith.pdf';
+    a.href = 'pdf/excerpts/The_Awakening_-_a_sample_from_Planetary_Defense_by_KC_Smith.pdf';
     a.download = 'The-Marine-and-the-Silent-Ship.pdf';
     document.body.appendChild(a);
     a.click();
