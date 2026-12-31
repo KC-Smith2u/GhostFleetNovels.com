@@ -1,3 +1,4 @@
+// JavaScript file
 let numButtonClicks = 0;
 function buttonClicked() {
     numButtonClicks = numButtonClicks + 1;
