@@ -69,3 +69,14 @@ function downloadPDFChapter1() {
     a.click();
     a.remove();
 }
+
+function downloadPDFChapter2() {
+    //ert("Download button clicked");
+    const a = document.createElement('a');
+    a.href = 'pdf/excerpts/The_Awakening_of_a_Guardian_-_a_sample_from_Planetary_Defense_by_KC_Smith.pdf';
+    a.download = 'The_Awakening_of_a_Guardian_-_a_sample_from_Planetary_Defense_by_KC_Smith.pdf';
+    a.download = 'The_Awakening_of_a_Guardian_-_a_sample_from_Planetary_Defense_by_KC_Smith.pdf';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+}
